@@ -1,0 +1,24 @@
+.container-xxl{
+    background-color: lightsalmon;
+    height: 50px;
+}
+.container-fluid{
+    background-color: lightpink;
+    height: 50px;
+}
+.container{
+    
+    border: 2px solid lightblue;
+}
+.row{
+    border:  2px solid lightcoral;
+}
+.col,.col-1,.col-2,.col-3,.col-4,.col-5,.col-6,.col-7,.col-8,.col-9,.col-10,.col-11,.col-12,.col-sm-4,.col-md-4,.col-xxl-4{
+    border: 2px solid lightgray;
+    background-color:lightsteelblue ;
+}
+.box1{
+    height: 200px;
+    width: 200px;
+    background-color: lightgoldenrodyellow;
+}

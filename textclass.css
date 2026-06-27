@@ -1,0 +1,29 @@
+.container-fluid{
+    height: 500px;
+
+}
+.div1{
+    width: 100px;
+    height: 100px;
+    background-color:chocolate;
+        
+    
+}
+.div2{
+    width: 75px;
+    height: 75px;
+    background-color:transparent;
+
+    right: 0px;
+    top: 200px;
+
+}
+    
+
+.div3{
+    width: 50px;
+    height: 50px;
+    background-color:hotpink;
+
+  
+}
